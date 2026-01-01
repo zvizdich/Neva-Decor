@@ -1,0 +1,179 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><meta name='viewport' content='width=device-width, initial-scale=1'/><style><meta name='viewport' content='width=device-width, initial-scale=1'/><style><!DOCTYPE html>
+<html lang="bs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neva Decor Sarajevo</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:#fffaf5;
+  color:#2a2a2a;
+}
+
+/* HERO */
+.hero{
+  min-height:70vh;
+  background:#fff3e6;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.hero-box{
+  background:white;
+  padding:50px 40px;
+  border-radius:24px;
+  text-align:center;
+  max-width:600px;
+}
+
+.hero h1{
+  font-size:2.6rem;
+  margin-bottom:10px;
+}
+
+.hero p{
+  font-size:1.1rem;
+  margin-bottom:25px;
+}
+
+.btn{
+  padding:14px 36px;
+  background:#e7cfb1;
+  color:#2a2a2a;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* SECTIONS */
+section{
+  padding:60px 20px;
+  text-align:center;
+}
+
+h2{
+  font-size:2rem;
+  margin-bottom:25px;
+}
+
+/* GALLERY */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  max-width:900px;
+  margin:auto;
+}
+
+.gallery img{
+  width:100%;
+  border-radius:18px;
+}
+
+/* BOOKING */
+.booking-form{
+  max-width:380px;
+  margin:auto;
+}
+
+.booking-form input,
+.booking-form button{
+  width:100%;
+  padding:14px;
+  margin-bottom:12px;
+  border-radius:10px;
+  border:1px solid #e0d6c8;
+}
+
+.booking-form button{
+  background:#e7cfb1;
+  border:none;
+  font-weight:600;
+  cursor:pointer;
+}
+
+/* INSTAGRAM */
+.instagram{
+  background:#fff3e6;
+}
+
+/* FOOTER */
+footer{
+  background:#f0e4d6;
+  padding:30px;
+  text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-box">
+    <h1>Neva Decor Sarajevo</h1>
+    <p>Balonske dekoracije za proslave, rođendane i posebne događaje</p>
+    <a href="#gallery" class="btn">Pogledaj radove</a>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <h2></h2>
+
+  <div class="gallery">
+    <!-- â¬ï¸ OVO SU DEFAULT PINTEREST SLIKE -->
+    <!-- ZAMIJENI LINKOVE SVOJIM -->
+
+    <img src="https://i.pinimg.com/736x/69/6c/a2/696ca2ff50f77e7022f7f755f285a7d2.jpg">
+    <img src="https://i.pinimg.com/1200x/33/fb/3a/33fb3a348a77bfb030926ed612495cb8.jpg">
+    <img src="https://i.pinimg.com/1200x/4c/f0/33/4cf033dc3958731d672e7e4fa7664760.jpg">
+    <img src="https://i.pinimg.com/736x/49/64/74/4964747c2e0ce2d65fcd5c9c5f693ccd.jpg">
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section>
+  <h2>Rezervacija</h2>
+  <form class="booking-form" onsubmit="sendBooking(event)">
+    <input type="text" placeholder="Ime i prezime" required>
+    <input type="tel" placeholder="Broj telefona" required>
+    <input type="date" required>
+    <button>Pošalji</button>
+  </form>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="instagram">
+  <h2>Instagram</h2>
+  <a href="https://instagram.com/nevadecorsarajevo" target="_blank" class="btn">
+    @nevadecorsarajevo
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Kontakt: +387 62 410 580</p>
+  <p>Neva Decor Sarajevo © 2026</p>
+</footer>
+
+<script>
+function sendBooking(e){
+  e.preventDefault();
+  alert("Hvala! Kontaktirat ćemo vas uskoro.");
+}
+</script>
+
+</body>
+</html></style></style>
